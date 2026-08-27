@@ -58,7 +58,7 @@ GitHub repository metadata + README text
 ## Files
 
 ```text
-github-for-research/
+github-dataset-cleaner/
 ├── clean_github_repos.py
 ├── README.md
 └── .gitignore
